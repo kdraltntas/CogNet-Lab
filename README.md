@@ -19,11 +19,15 @@ For the classroom demonstration, select A04 and the Experienced profile. Run the
 
 ## Archived evaluation
 
-Experiment Results reads the 96 profile comparisons and 48 frequency and recency cases. The manifest identifies the original evaluation source revision. This submission contains the corresponding model files and the classroom interface. The simulations use synthetic histories and uncalibrated timing parameters.
+Experiment Results reads 96 profile comparisons and 48 frequency and recency cases. The simulations use synthetic histories and uncalibrated timing parameters.
 
-Inspect the run plan with the first command. The second command reproduces the evaluation in a separate output directory.
+Stop Streamlit with Ctrl+C. From the same checkout, inspect the run plan and reproduce the evaluation in a separate output directory.
 
 ```powershell
 .\.venv\Scripts\python.exe -m cognet.experiment_cli plan
 .\.venv\Scripts\python.exe -m cognet.experiment_cli run --output results/reproduction
 ```
+
+At public revision [`a1c5148`](https://github.com/kdraltntas/CogNet-Lab/commit/a1c5148c1109fd7220f8ac4d9d9cd769fffd6987), all 144 runs reproduced `runs.csv`, `summary.json`, and `traces.json` byte for byte. Compare these files in `results/reproduction/` with their counterparts in `results/main_evaluation/`.
+
+Only `source_commit` differed in `manifest.json`. The archived value identifies the original evaluation before public release. Each rerun records the current checkout's Git revision, so you can verify the results using the public code alone.
