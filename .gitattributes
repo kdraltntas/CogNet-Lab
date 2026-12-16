@@ -1,0 +1,3 @@
+# Preserve the archived CLI export's LF bytes across checkouts.
+results/main_evaluation/*.csv text eol=lf
+results/main_evaluation/*.json text eol=lf

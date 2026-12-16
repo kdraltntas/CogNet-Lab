@@ -1,0 +1,1139 @@
+{
+  "schema_version": 1,
+  "scenario_set_version": "1",
+  "source_commit": "9769467aa9542e17f40d02cd7a73484e6c55163e",
+  "model_parameters": {
+    "decay": 0.5,
+    "activation_offset": 0.0,
+    "latency_exponent": 1.0,
+    "retrieval_threshold": -2.0,
+    "latency_factor": 0.2,
+    "production_time": 0.05
+  },
+  "time_unit": "seconds",
+  "random_seed": null,
+  "run_count": 144,
+  "run_plans": [
+    {
+      "run_id": "B-M0-A01-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A01-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-A02-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A02-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-A03-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A03-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-A04-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A04-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-A05-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A05-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-A06-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-A06-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D01-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D01-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D02-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D02-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D03-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D03-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D04-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D04-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D05-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D05-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M0-D06-b1",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M0-D06-b2",
+      "experiment": "B",
+      "condition": "M0",
+      "scenario_id": "D06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A01-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A01-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A02-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A02-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A03-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A03-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A04-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A04-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A05-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A05-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-A06-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-A06-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D01-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D01-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D02-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D02-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D03-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D03-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D04-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D04-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D05-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D05-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M1-D06-b1",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M1-D06-b2",
+      "experiment": "B",
+      "condition": "M1",
+      "scenario_id": "D06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A01-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A01-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A02-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A02-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A03-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A03-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A04-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A04-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A05-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A05-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-A06-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-A06-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D01-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D01-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D02-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D02-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D03-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D03-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D04-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D04-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D05-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D05-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M2-D06-b1",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M2-D06-b2",
+      "experiment": "B",
+      "condition": "M2",
+      "scenario_id": "D06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A01-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A01-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A02-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A02-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A03-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A03-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A04-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A04-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A05-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A05-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-A06-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-A06-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D01-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D01",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D01-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D01",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D02-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D02",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D02-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D02",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D03-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D03",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D03-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D03",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D04-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D04",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D04-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D04",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D05-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D05",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D05-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D05",
+      "budget": 2
+    },
+    {
+      "run_id": "B-M3-D06-b1",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D06",
+      "budget": 1
+    },
+    {
+      "run_id": "B-M3-D06-b2",
+      "experiment": "B",
+      "condition": "M3",
+      "scenario_id": "D06",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A01-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A01-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A02-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A02-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A03-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A03-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A04-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A04-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A05-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A05-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C1-A06-b1",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C1-A06-b2",
+      "experiment": "C",
+      "condition": "C1",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A01-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A01-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A02-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A02-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A03-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A03-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A04-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A04-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A05-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A05-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C2-A06-b1",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C2-A06-b2",
+      "experiment": "C",
+      "condition": "C2",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A01-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A01-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A02-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A02-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A03-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A03-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A04-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A04-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A05-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A05-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C3-A06-b1",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C3-A06-b2",
+      "experiment": "C",
+      "condition": "C3",
+      "scenario_id": "A06",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A01-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A01",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A01-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A01",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A02-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A02",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A02-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A02",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A03-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A03",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A03-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A03",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A04-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A04",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A04-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A04",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A05-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A05",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A05-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A05",
+      "budget": 2
+    },
+    {
+      "run_id": "C-C4-A06-b1",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A06",
+      "budget": 1
+    },
+    {
+      "run_id": "C-C4-A06-b2",
+      "experiment": "C",
+      "condition": "C4",
+      "scenario_id": "A06",
+      "budget": 2
+    }
+  ],
+  "history_reference_ages_s": {
+    "M1": {
+      "primary": [
+        100
+      ],
+      "alternative": [
+        100
+      ]
+    },
+    "M2": {
+      "primary": [
+        20,
+        30
+      ],
+      "alternative": [
+        100
+      ]
+    },
+    "M3": {
+      "primary": [
+        10,
+        20,
+        30
+      ],
+      "alternative": [
+        30,
+        40
+      ]
+    },
+    "C1": {
+      "primary": [
+        100
+      ],
+      "alternative": [
+        25
+      ]
+    },
+    "C2": {
+      "primary": [
+        10
+      ],
+      "alternative": [
+        25
+      ]
+    },
+    "C3": {
+      "primary": [
+        100,
+        110,
+        120
+      ],
+      "alternative": [
+        25
+      ]
+    },
+    "C4": {
+      "primary": [
+        10,
+        20,
+        30
+      ],
+      "alternative": [
+        25
+      ]
+    }
+  },
+  "cue_assignments": {
+    "same-switch peer unreachable": {
+      "primary": "vlan",
+      "alternative": null,
+      "pair": null
+    },
+    "cross-switch peer unreachable": {
+      "primary": "trunk",
+      "alternative": null,
+      "pair": null
+    },
+    "off-subnet destinations unreachable": {
+      "primary": "gateway",
+      "alternative": null,
+      "pair": null
+    },
+    "single remote service unreachable": {
+      "primary": "acl",
+      "alternative": null,
+      "pair": null
+    },
+    "automatic address setup stalled": {
+      "primary": "dhcp",
+      "alternative": null,
+      "pair": null
+    },
+    "named endpoint unavailable while numeric endpoint works": {
+      "primary": "dns",
+      "alternative": null,
+      "pair": null
+    },
+    "local service unreachable": {
+      "primary": "vlan",
+      "alternative": "trunk",
+      "pair": "vlan_trunk"
+    },
+    "remote connectivity failure": {
+      "primary": "acl",
+      "alternative": "gateway",
+      "pair": "gateway_acl"
+    },
+    "application access failure": {
+      "primary": "dhcp",
+      "alternative": "dns",
+      "pair": "dhcp_dns"
+    }
+  }
+}
